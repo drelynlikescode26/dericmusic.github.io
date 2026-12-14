@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" width="1000" height="780" fill="#c32b20" role="img" aria-label="Deric">
+<title>Deric</title>
+<defs><mask id="gap"><rect width="100" height="78" fill="white"/><path d="M84 46q0 13 14 14-13 2-19 16 1-13-13-13 12-3 18-17" stroke="black" stroke-width="2" fill="black"/></mask></defs>
+<path fill-rule="evenodd" d="M2 65L13 63 37 15 25 17C18 19 20 29 11 28 0 26 10 12 35 9 65 3 97 8 90 38 84 61 63 70 34 70L0 72ZM55 13L30 64C63 64 68 41 72 30 75 16 67 12 55 13" mask="url(#gap)"/>
+<path d="M84 46q0 13 14 14-13 2-19 16 1-13-13-13 12-3 18-17" stroke="#c32b20" stroke-width=".4"/>
+</svg>

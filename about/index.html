@@ -1,264 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Deric | About</title>
-  <meta name="description" content="Meet Deric, an Atlanta recording artist and songwriter making R&B and melodic rap.">
-  <meta property="og:title" content="Deric | About">
-  <meta property="og:description" content="Meet Deric, an Atlanta recording artist and songwriter making R&B and melodic rap.">
-  <meta property="og:image" content="/assets/hero/hero-poster.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="/assets/hero/hero-poster.jpg">
-  <link rel="stylesheet" href="/style.css?v=20261002-polish">
-  <link rel="stylesheet" href="/css/nav.css?v=20261002-polish">
-  <link rel="stylesheet" href="/css/pages.css?v=20261002-polish">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <style>
-    /* ── Bio ── */
-    .about-bio-layout {
-      display: grid;
-      grid-template-columns: 280px 1fr;
-      gap: 5rem;
-      align-items: start;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#161411">
+<title>Deric | About</title>
+<meta name="description" content="Get to know Deric, the Atlanta artist and songwriter behind Mood Swings &amp; Melodies and #PLUGGAINTDEAD 2.">
+<link rel="canonical" href="https://dericmusic.com/about/">
+<meta property="og:title" content="Deric | About">
+<meta property="og:site_name" content="Deric">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dericmusic.com/about/">
+<meta property="og:description" content="Get to know Deric, the Atlanta artist and songwriter behind Mood Swings &amp; Melodies and #PLUGGAINTDEAD 2.">
+<meta property="og:image" content="https://dericmusic.com/assets/artist/deric-plaza.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deric | About">
+<meta name="twitter:description" content="Get to know Deric, the Atlanta artist and songwriter behind Mood Swings &amp; Melodies and #PLUGGAINTDEAD 2.">
+<meta name="twitter:image" content="https://dericmusic.com/assets/artist/deric-plaza.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/artist/deric-star-red.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" as="font" href="/assets/artist/anton.ttf" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/css/artist.css?v=1">
+<script src="/js/artist.js?v=1" defer></script>
 
-    .about-photo {
-      aspect-ratio: 4 / 5;
-      border-radius: 16px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      overflow: hidden;
-      position: sticky;
-      top: calc(var(--nav-h) + 2rem);
-    }
-
-    .about-photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: top;
-      display: block;
-    }
-
-    .about-text {
-      display: flex;
-      flex-direction: column;
-      gap: 1.75rem;
-    }
-
-    .about-text p {
-      margin: 0;
-      color: rgba(245, 245, 245, 0.75);
-      line-height: 1.95;
-      font-size: 1.025rem;
-    }
-
-    .about-text em {
-      font-style: italic;
-      color: var(--text);
-    }
-
-    .about-text strong {
-      color: var(--text);
-      font-weight: 600;
-    }
-
-    /* ── Follow section ── */
-    .follow-grid {
-      display: flex;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-    }
-
-    /* ── Responsive ── */
-    @media (max-width: 900px) {
-      .about-bio-layout {
-        grid-template-columns: 220px 1fr;
-        gap: 3rem;
-      }
-    }
-
-    @media (max-width: 768px) {
-      .about-bio-layout {
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
-      }
-
-      .about-photo {
-        max-width: 220px;
-        aspect-ratio: 1;
-        position: static;
-      }
-    }
-
-  </style>    <link rel="canonical" href="https://dericmusic.com/about/">
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#0b0a0a">
 </head>
-<body>
-
-  <!-- Navigation -->
-  <nav class="site-nav solid" id="siteNav" aria-label="Site navigation">
-    <a href="/" class="nav-logo">Deric</a>
-    <div class="nav-links">
-      <a href="/music/">Music</a>
-      <a href="/videos/">Videos</a>
-      <a href="/about/" aria-current="page">About</a>
-      <a href="/press/">Press</a>
-      <a href="/contact/">Contact</a>
-        <a href="/merch/">Shop</a>
-    </div>
-    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-  <div class="nav-mobile" id="navMobile" aria-hidden="true">
-    <button class="nav-mobile-close" id="navMobileClose" aria-label="Close menu">✕</button>
-    <a href="/music/">Music</a>
-    <a href="/videos/">Videos</a>
-    <a href="/about/" aria-current="page">About</a>
-    <a href="/press/">Press</a>
-    <a href="/contact/">Contact</a>
-      <a href="/merch/">Shop</a>
-  </div>
-
-  <div class="page-wrap">
-
-    <!-- Page Hero -->
-    <header class="page-hero">
-      <div class="page-hero-inner">
-        <div class="page-kicker">Drelyn Walker</div>
-        <h1 class="page-title">Deric</h1>
-      </div>
-    </header>
-
-    <main class="page-main">
-
-<!-- ── Bio ── -->
-      <section class="p-section">
-        <div class="p-label">Bio</div>
-        <div class="about-bio-layout">
-
-          <div class="about-photo">
-            <img src="/assets/gallery1.webp" alt="Portrait of Deric" loading="lazy">
-          </div>
-
-          <div class="about-text">
-            <p>
-              <strong>Deric</strong> is the artist name of Drelyn Walker, a singer and songwriter from Atlanta.
-              His records move between R&amp;B and melodic rap.
-            </p>
-            <p>
-              His latest tape, <strong>#PLUGGAINTDEAD 2</strong>, arrived on October 9, 2026.
-              Across 13 tracks, it carries the Plugg story into its next chapter, from
-              <em>Tears To Your Eyes</em> and <em>Prada</em> to <em>Depending on What You Say</em>.
-              Same heart. Deeper story.
-            </p>
-            <p>
-              From the first Plugg tape to this new release, Deric continues to build a catalog
-              that also includes the <em>Mood Swings &amp; Melodies</em> series.
-              Hear the latest tape, explore the catalog, and watch the full playlist.
-            </p>
-            <p>
-              His music has appeared on Spotify and Apple Music editorial playlists, including
-              Spotify's <em>Fresh Finds</em>.
-            </p>
-
-            <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 0.5rem;">
-              <a class="btn-outline" href="/pluggaintdead2/?from=about">
-                <i class="fas fa-headphones" aria-hidden="true"></i> Listen to the latest tape
-              </a>
-              <a class="btn-outline" href="https://open.spotify.com/artist/08nIFJLOyYWc5eWJCa4S8X" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-spotify"></i> Spotify
-              </a>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <hr class="p-rule">
-
-      <section class="p-section" aria-label="Career statistics">
-        <div class="p-label">By the Numbers</div>
-        <div class="stats-row">
-          <div class="stat-item">
-            <div class="stat-value"><span class="stat-counter" data-target="20" data-suffix="M+" aria-hidden="true">20M+</span><span class="stat-sr-only">20M+</span></div>
-            <div class="stat-label">Total streams</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-value"><span class="stat-counter" data-target="200" data-suffix="+" aria-hidden="true">200+</span><span class="stat-sr-only">200+</span></div>
-            <div class="stat-label">Verified credits on Muso.ai</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-value"><span class="stat-counter" data-target="5" data-suffix="+" aria-hidden="true">5+</span><span class="stat-sr-only">5+</span></div>
-            <div class="stat-label">Years active</div>
-          </div>
-        </div>
-      </section>
-
-      <hr class="p-rule">
-
-      <!-- ── Follow ── -->
-      <section class="p-section">
-        <div class="p-label">Follow</div>
-        <div class="follow-grid">
-          <a class="btn-outline" href="https://instagram.com/envyderic" target="_blank" rel="noopener noreferrer">
-            <i class="fab fa-instagram"></i> Instagram
-          </a>
-          <a class="btn-outline" href="https://tiktok.com/@envyderic" target="_blank" rel="noopener noreferrer">
-            <i class="fab fa-tiktok"></i> TikTok
-          </a>
-          <a class="btn-outline" href="https://youtube.com/@envyderic" target="_blank" rel="noopener noreferrer">
-            <i class="fab fa-youtube"></i> YouTube
-          </a>
-          <a class="btn-outline" href="https://on.soundcloud.com/QkBEypZEjKWjtqOwt4" target="_blank" rel="noopener noreferrer">
-            <i class="fab fa-soundcloud"></i> SoundCloud
-          </a>
-          <a class="btn-outline" href="https://discord.gg/EMBhkprCtp" target="_blank" rel="noopener noreferrer">
-            <i class="fab fa-discord"></i> Discord
-          </a>
-        </div>
-      </section>
-
-    </main>
-  </div>
-
-  <!-- Footer -->
-  <footer class="page-footer">
-    <div class="page-footer-inner">
-      <nav class="page-footer-nav" aria-label="Footer navigation">
-        <a href="/music/">Music</a>
-        <a href="/videos/">Videos</a>
-        <a href="/about/">About</a>
-        <a href="/press/">Press</a>
-        <a href="/contact/">Contact</a>
-        <a href="/merch/">Shop</a>
-        <a href="https://service.dericmusic.com" target="_blank" rel="noopener">Services</a>
-      </nav>
-      <div class="page-footer-right">
-        <div class="page-footer-social">
-          <a href="https://instagram.com/envyderic" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://tiktok.com/@envyderic" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-          <a href="https://youtube.com/@envyderic" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-          <a href="https://on.soundcloud.com/QkBEypZEjKWjtqOwt4" target="_blank" rel="noopener noreferrer" aria-label="SoundCloud"><i class="fab fa-soundcloud"></i></a>
-          <a href="https://discord.gg/EMBhkprCtp" target="_blank" rel="noopener noreferrer" aria-label="Discord"><i class="fab fa-discord"></i></a>
-        </div>
-        <div class="page-footer-copy">© 2026 Deric. All rights reserved.</div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="/js/nav.js?v=20261002-polish"></script>
-  <script src="/js/stat-counters.js?v=20261002-polish"></script>
+<body data-view="about">
+<header>
+<a href="/" class="mark" aria-label="Deric homepage"><svg viewBox="0 0 100 78" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2 65L13 63 37 15 25 17C18 19 20 29 11 28 0 26 10 12 35 9 65 3 97 8 90 38 84 61 63 70 34 70L0 72ZM55 13L30 64C63 64 68 41 72 30 75 16 67 12 55 13"/><path d="M84 46q0 13 14 14-13 2-19 16 1-13-13-13 12-3 18-17" stroke="var(--cut)" stroke-width="2"/></svg></a><button id="menuOpen" aria-label="Open menu" aria-controls="menu" aria-haspopup="dialog"><i></i><i></i></button></header>
+<main>
+<section id="about" class="page">
+<h1>About</h1>
+<div class="stats" aria-label="By the numbers"><span><b>20M+</b>Streams</span><span><b>200+</b>Muso.ai credits</span><span><b>5+</b>Years active</span></div>
+<div class="story">
+<button type="button" data-photo="/assets/gallery1.JPG" aria-label="Enlarge Deric portrait in a black sweatshirt"><img loading="lazy" src="/assets/gallery1.webp" alt="Deric portrait in a black sweatshirt"></button>
+<div><h2>Deric</h2>
+<p>Drelyn Walker writes and records as Deric. He’s from Atlanta, and his early work under the name Envy Deric includes a feature on PnB Rock’s <a href="https://soundcloud.com/pnbrock/timin">“Timin’”</a>.</p>
+<p>His catalog runs from the <em>Mood Swings &amp; Melodies</em> series to “Glass” with Marcelus Airlinez. Spotify featured his music on <em>Fresh Finds</em>.</p>
+<p>His 13-track tape <a href="/pluggaintdead2/">#PLUGGAINTDEAD 2</a> includes “Prada,” “Tears to Your Eyes” and “Depending on What You Say.”</p></div>
+</div>
+<div class="strip">
+<button type="button" data-photo="/assets/artist/deric-elevator.jpg" aria-label="Enlarge Deric outside the elevators"><img loading="lazy" src="/assets/artist/deric-elevator.jpg" alt="Deric outside the elevators"></button>
+<button type="button" data-photo="/assets/artist/deric-varsity.jpg" aria-label="Enlarge Deric in a red varsity jacket"><img loading="lazy" src="/assets/artist/deric-varsity.jpg" alt="Deric in a red varsity jacket"></button>
+<button type="button" data-photo="/assets/artist/deric-sunset.jpg" aria-label="Enlarge Deric at sunset"><img loading="lazy" src="/assets/artist/deric-sunset.jpg" alt="Deric at sunset"></button></div>
+<a class="link" href="/press/">Photos &amp; press</a>
+</section>
+</main>
+<footer><nav class="socials" aria-label="Social profiles">
+<a href="https://instagram.com/envyderic" aria-label="Instagram"><img src="/assets/artist/instagram.svg" alt=""></a>
+<a href="https://www.tiktok.com/@envyderic" aria-label="TikTok"><img src="/assets/artist/tiktok.svg" alt=""></a>
+<a href="https://youtube.com/@envyderic" aria-label="YouTube"><img src="/assets/artist/youtube.svg" alt=""></a>
+<a href="https://open.spotify.com/artist/08nIFJLOyYWc5eWJCa4S8X" aria-label="Spotify"><img src="/assets/artist/spotify.svg" alt=""></a>
+<a href="https://soundcloud.com/deric-music-920338099" aria-label="SoundCloud"><img src="/assets/artist/soundcloud.svg" alt=""></a>
+<a href="https://discord.gg/EMBhkprCtp" aria-label="Discord"><img src="/assets/artist/discord.svg" alt=""></a></nav><small>© 2026 Deric</small></footer>
+<dialog id="menu" aria-label="Site menu"><div class="panel">
+<a href="/" class="mark" aria-label="Deric homepage"><svg viewBox="0 0 100 78" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2 65L13 63 37 15 25 17C18 19 20 29 11 28 0 26 10 12 35 9 65 3 97 8 90 38 84 61 63 70 34 70L0 72ZM55 13L30 64C63 64 68 41 72 30 75 16 67 12 55 13"/><path d="M84 46q0 13 14 14-13 2-19 16 1-13-13-13 12-3 18-17" stroke="var(--cut)" stroke-width="2"/></svg></a><button class="close" data-close aria-label="Close menu" autofocus></button>
+<nav class="links">
+<a href="/music/">music</a>
+<a href="/videos/">videos</a>
+<a href="/about/">about</a>
+<a href="/press/">press</a>
+<a href="/contact/">contact</a>
+<a href="/merch/">shop</a>
+<a href="/join/">Stay tapped in</a></nav>
+<nav class="socials" aria-label="Social profiles">
+<a href="https://instagram.com/envyderic" aria-label="Instagram"><img src="/assets/artist/instagram.svg" alt=""></a>
+<a href="https://www.tiktok.com/@envyderic" aria-label="TikTok"><img src="/assets/artist/tiktok.svg" alt=""></a>
+<a href="https://youtube.com/@envyderic" aria-label="YouTube"><img src="/assets/artist/youtube.svg" alt=""></a>
+<a href="https://open.spotify.com/artist/08nIFJLOyYWc5eWJCa4S8X" aria-label="Spotify"><img src="/assets/artist/spotify.svg" alt=""></a>
+<a href="https://soundcloud.com/deric-music-920338099" aria-label="SoundCloud"><img src="/assets/artist/soundcloud.svg" alt=""></a>
+<a href="https://discord.gg/EMBhkprCtp" aria-label="Discord"><img src="/assets/artist/discord.svg" alt=""></a></nav></div></dialog>
+<dialog id="viewer" aria-label="Photo viewer"><button class="close" data-close aria-label="Close photo" autofocus></button><img alt=""><div><span></span><a download>Download</a></div></dialog>
+<noscript><nav class="links" aria-label="Pages">
+<a href="/music/">music</a>
+<a href="/videos/">videos</a>
+<a href="/about/">about</a>
+<a href="/press/">press</a>
+<a href="/contact/">contact</a>
+<a href="/merch/">shop</a>
+<a href="/join/">Stay tapped in</a></nav></noscript>
 </body>
 </html>

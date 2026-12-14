@@ -1,27 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-Content-Type-Options" content="nosniff">
-    <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <style>
-      html { height: 100%; overflow: hidden; overscroll-behavior: none; }
-      body.homepage { position: fixed; inset: 0; width: 100%; height: 100%; height: 100dvh; min-height: 0; overflow: hidden; overscroll-behavior: none; }
-    </style>
-    <title>Deric | Official</title>
-    <meta name="description" content="The official site for Deric. Listen to the music, watch videos, and get updates.">
-    <meta property="og:title" content="Deric | Official">
-    <meta property="og:site_name" content="Deric">
-    <meta name="twitter:title" content="Deric | Official">
-    <meta property="og:description" content="Listen to Deric's music, watch videos, and get updates.">
-    <meta name="twitter:description" content="Listen to Deric's music, watch videos, and get updates.">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta property="og:image" content="https://dericmusic.com/assets/releases/pluggaintdead-2-cover.jpg">
-    <meta name="twitter:image" content="https://dericmusic.com/assets/releases/pluggaintdead-2-cover.jpg">
-    <script type="application/ld+json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#ded4c4">
+<title>Deric | Official</title>
+<meta name="description" content="The official site of Deric. Explore music, watch videos, find press photos and get updates.">
+<link rel="canonical" href="https://dericmusic.com/">
+<meta property="og:title" content="Deric | Official">
+<meta property="og:site_name" content="Deric">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dericmusic.com/">
+<meta property="og:description" content="The official site of Deric. Explore music, watch videos, find press photos and get updates.">
+<meta property="og:image" content="https://dericmusic.com/assets/artist/deric-nike.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deric | Official">
+<meta name="twitter:description" content="The official site of Deric. Explore music, watch videos, find press photos and get updates.">
+<meta name="twitter:image" content="https://dericmusic.com/assets/artist/deric-nike.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/artist/deric-star-red.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" as="font" href="/assets/artist/anton.ttf" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/css/artist.css?v=1">
+<script src="/js/artist.js?v=1" defer></script>
+<script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
@@ -35,7 +38,7 @@
           "name": "Deric",
           "url": "https://dericmusic.com",
           "description": "Official music and merch hub for Deric. Singer, songwriter, and R&B artist.",
-          "image": "https://dericmusic.com/assets/hero/hero-poster.jpg",
+          "image": "https://dericmusic.com/assets/artist/deric-nike.jpg",
           "genre": ["R&B", "Melodic Rap"],
           "sameAs": [
             "https://open.spotify.com/artist/08nIFJLOyYWc5eWJCa4S8X",
@@ -49,153 +52,49 @@
       ]
     }
     </script>
-    <link rel="canonical" href="https://dericmusic.com/">
-    <link rel="stylesheet" href="style.css?v=20261002-polish">
-    <link rel="stylesheet" href="hero.css?v=20261002-polish">
-    <link rel="stylesheet" href="css/nav.css?v=20261002-polish">
-    <link rel="stylesheet" href="css/hero-refresh.css?v=20261002-polish">
-    <link rel="stylesheet" href="css/hero-video.css?v=20261002-polish">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#0b0a0a">
-    <link rel="stylesheet" href="/css/newsletter.css?v=20261002-polish">
-    <script src="/js/newsletter.js?v=20261002-polish" defer></script>
-    <link rel="stylesheet" href="/css/album-countdown.css?v=20261002-polish">
-    <link rel="stylesheet" href="/css/release-announcement.css?v=20261009-icons">
-    <script src="/js/release-announcement.js?v=20261009-cooldown" defer></script>
 </head>
-<body class="homepage">
+<body data-view="home">
+<header>
+<a href="/" class="mark" aria-label="Deric homepage"><svg viewBox="0 0 100 78" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2 65L13 63 37 15 25 17C18 19 20 29 11 28 0 26 10 12 35 9 65 3 97 8 90 38 84 61 63 70 34 70L0 72ZM55 13L30 64C63 64 68 41 72 30 75 16 67 12 55 13"/><path d="M84 46q0 13 14 14-13 2-19 16 1-13-13-13 12-3 18-17" stroke="var(--cut)" stroke-width="2"/></svg></a><button id="menuOpen" aria-label="Open menu" aria-controls="menu" aria-haspopup="dialog"><i></i><i></i></button></header>
+<main>
+<section id="home">
+<div class="photo"><img alt="Deric in a black Nike beanie" src="/assets/artist/deric-nike.jpg" fetchpriority="high"></div>
+<h1><svg aria-label="Deric" viewBox="0 0 100 470" role="img"><text transform="translate(6 0) rotate(90)" textLength="470" lengthAdjust="spacingAndGlyphs" font-size="108" fill="currentColor">DERIC</text></svg></h1>
+<nav class="socials" aria-label="Social profiles">
+<a href="https://instagram.com/envyderic" aria-label="Instagram"><img src="/assets/artist/instagram.svg" alt=""></a>
+<a href="https://www.tiktok.com/@envyderic" aria-label="TikTok"><img src="/assets/artist/tiktok.svg" alt=""></a>
+<a href="https://youtube.com/@envyderic" aria-label="YouTube"><img src="/assets/artist/youtube.svg" alt=""></a>
+<a href="https://open.spotify.com/artist/08nIFJLOyYWc5eWJCa4S8X" aria-label="Spotify"><img src="/assets/artist/spotify.svg" alt=""></a>
+<a href="https://soundcloud.com/deric-music-920338099" aria-label="SoundCloud"><img src="/assets/artist/soundcloud.svg" alt=""></a>
+<a href="https://discord.gg/EMBhkprCtp" aria-label="Discord"><img src="/assets/artist/discord.svg" alt=""></a></nav>
+</section>
+</main>
 
-    <!-- Global Navigation -->
-    <nav class="site-nav" id="siteNav" aria-label="Site navigation">
-      <a href="/" class="nav-logo">Deric</a>
-      <div class="nav-links">
-        <a href="/music/">Music</a>
-        <a href="/videos/">Videos</a>
-        <a href="/about/">About</a>
-        <a href="/press/">Press</a>
-        <a href="/contact/">Contact</a>
-        <a href="/merch/">Shop</a>
-      </div>
-      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
-    <div class="nav-mobile" id="navMobile" aria-hidden="true">
-      <button class="nav-mobile-close" id="navMobileClose" aria-label="Close menu">✕</button>
-      <a href="/music/">Music</a>
-      <a href="/videos/">Videos</a>
-      <a href="/about/">About</a>
-      <a href="/press/">Press</a>
-      <a href="/contact/">Contact</a>
-      <a href="/merch/">Shop</a>
-    </div>
+<dialog id="menu" aria-label="Site menu"><div class="panel">
+<a href="/" class="mark" aria-label="Deric homepage"><svg viewBox="0 0 100 78" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2 65L13 63 37 15 25 17C18 19 20 29 11 28 0 26 10 12 35 9 65 3 97 8 90 38 84 61 63 70 34 70L0 72ZM55 13L30 64C63 64 68 41 72 30 75 16 67 12 55 13"/><path d="M84 46q0 13 14 14-13 2-19 16 1-13-13-13 12-3 18-17" stroke="var(--cut)" stroke-width="2"/></svg></a><button class="close" data-close aria-label="Close menu" autofocus></button>
+<nav class="links">
+<a href="/music/">music</a>
+<a href="/videos/">videos</a>
+<a href="/about/">about</a>
+<a href="/press/">press</a>
+<a href="/contact/">contact</a>
+<a href="/merch/">shop</a>
+<a href="/join/">Stay tapped in</a></nav>
+<nav class="socials" aria-label="Social profiles">
+<a href="https://instagram.com/envyderic" aria-label="Instagram"><img src="/assets/artist/instagram.svg" alt=""></a>
+<a href="https://www.tiktok.com/@envyderic" aria-label="TikTok"><img src="/assets/artist/tiktok.svg" alt=""></a>
+<a href="https://youtube.com/@envyderic" aria-label="YouTube"><img src="/assets/artist/youtube.svg" alt=""></a>
+<a href="https://open.spotify.com/artist/08nIFJLOyYWc5eWJCa4S8X" aria-label="Spotify"><img src="/assets/artist/spotify.svg" alt=""></a>
+<a href="https://soundcloud.com/deric-music-920338099" aria-label="SoundCloud"><img src="/assets/artist/soundcloud.svg" alt=""></a>
+<a href="https://discord.gg/EMBhkprCtp" aria-label="Discord"><img src="/assets/artist/discord.svg" alt=""></a></nav></div></dialog>
 
-    <section class="hero">
-        <div class="hero-media">
-            <video
-                class="hero-video"
-                muted
-                loop
-                playsinline
-                autoplay
-                preload="auto"
-                poster="assets/hero/hero-poster.jpg"
-            >
-                <source src="assets/hero/glass%208%20sec%20loop.mp4" type="video/mp4" />
-                <source src="assets/hero/glass%208%20sec%20loop.webm" type="video/webm" />
-            </video>
-            <div class="hero-overlay"></div>
-        </div>
-        <div class="grain-overlay"></div>
-        <div class="hero-content">
-            <div class="hero-refresh">
-                <!-- Cinematic floor layout -->
-                <div class="hero-floor">
-                    <!-- Left: Identity + socials -->
-                    <div class="hero-floor-left">
-                        <h1 class="hero-name">DERIC</h1>
-                        <div class="hero-subline">Singer · Songwriter · Artist</div>
-                        <div class="hero-social-row">
-                            <a href="https://instagram.com/envyderic" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                                <i class="fab fa-instagram"></i>
-                            </a>
-                            <a href="https://tiktok.com/@envyderic" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
-                                <i class="fab fa-tiktok"></i>
-                            </a>
-                            <a href="https://youtube.com/@envyderic" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-                                <i class="fab fa-youtube"></i>
-                            </a>
-                            <a href="https://open.spotify.com/artist/08nIFJLOyYWc5eWJCa4S8X" target="_blank" rel="noopener noreferrer" aria-label="Spotify">
-                                <i class="fab fa-spotify"></i>
-                            </a>
-                            <a href="https://on.soundcloud.com/QkBEypZEjKWjtqOwt4" target="_blank" rel="noopener noreferrer" aria-label="SoundCloud">
-                                <i class="fab fa-soundcloud"></i>
-                            </a>
-                            <a href="https://discord.gg/EMBhkprCtp" target="_blank" rel="noopener noreferrer" aria-label="Discord">
-                                <i class="fab fa-discord"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Right: CTAs -->
-                    <div class="hero-floor-right">
-                        <a class="hero-tape-shortcut hero-action-icon hero-action-listen" href="/pluggaintdead2/?from=home-shortcut" aria-label="Listen to #PLUGGAINTDEAD 2" title="Listen to the tape"><i class="fa-solid fa-play" aria-hidden="true"></i></a>
-                        <button type="button" id="open-email" class="hero-btn-email hero-action-icon" aria-label="Stay tapped in — email updates" title="Stay tapped in" aria-haspopup="dialog" aria-controls="emailModal">
-                            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
-                        </button>
-                        <noscript><a href="/contact/#newsletter">Get email updates</a></noscript>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <script src="js/nav.js?v=20261002-polish"></script>
-    <script src="js/hero-refresh.js?v=20261002-polish"></script>
-    <script src="js/hero-video.js?v=20261002-polish"></script>
-
-    <div class="email-modal" id="emailModal" role="dialog" aria-modal="true" aria-labelledby="emailTitle" hidden>
-        <div class="email-card">
-            <button type="button" class="email-close" id="close-email" aria-label="Close signup form">✕</button>
-            <h2 class="email-title" id="emailTitle">Stay tapped in</h2>
-            <p class="email-copy">Get an email when Deric has new music or show news to share.</p>
-            <div data-newsletter>
-              <div class="ml-embedded" data-form="ZEx5pV"></div>
-              <p data-newsletter-status role="status" aria-live="polite"></p>
-              <details data-newsletter-fallback open>
-                <summary>Use the email request form instead</summary>
-                <p>This sends your address to Deric. It does not automatically subscribe you to the mailing list.</p>
-                <form class="email-form" id="heroEmailForm" action="https://formspree.io/f/xjgpwpyv" method="POST">
-                <input type="hidden" name="_subject" value="Website signup: dericmusic.com">
-                <input type="text" name="_gotcha" class="signup-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
-                <label class="visually-hidden" for="heroEmailInput">Email address</label>
-                <input class="email-input" type="email" id="heroEmailInput" name="email" placeholder="Email address" autocomplete="email" required>
-                <button class="email-submit" type="submit">Send request</button>
-            </form>
-            <p class="email-status" id="emailStatus" role="status" aria-live="polite"></p>
-              </details>
-            </div>
-        </div>
-    </div>
-
-
-
-    <dialog class="release-announcement" id="releaseAnnouncement" aria-labelledby="releaseAnnouncementTitle" aria-describedby="releaseAnnouncementDescription">
-      <button class="release-announcement-close" type="button" aria-label="Close release announcement" autofocus>×</button>
-      <img class="release-announcement-art" src="/assets/releases/pluggaintdead-2-cover.jpg" width="1254" height="1254" alt="#PLUGGAINTDEAD 2 official cover art">
-      <div class="release-announcement-copy">
-        <p class="release-announcement-eyebrow">THE TAPE IS OUT NOW</p>
-        <h2 id="releaseAnnouncementTitle">#PLUGGAINTDEAD 2</h2>
-        <p id="releaseAnnouncementDescription">Same heart. Deeper story.<br>13 tracks. Run it from the top.</p>
-        <a class="release-announcement-listen" href="/pluggaintdead2/">Listen to the tape <i class="fa-solid fa-play" aria-hidden="true"></i></a>
-        <button class="release-announcement-later" type="button">Keep exploring</button>
-      </div>
-    </dialog>
-
+<noscript><nav class="links" aria-label="Pages">
+<a href="/music/">music</a>
+<a href="/videos/">videos</a>
+<a href="/about/">about</a>
+<a href="/press/">press</a>
+<a href="/contact/">contact</a>
+<a href="/merch/">shop</a>
+<a href="/join/">Stay tapped in</a></nav></noscript>
 </body>
 </html>

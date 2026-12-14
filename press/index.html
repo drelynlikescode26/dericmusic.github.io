@@ -1,353 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Deric | Press / EPK</title>
-  <meta name="description" content="Press information, selected releases, and booking contact for Deric.">
-  <meta property="og:title" content="Deric | Press / EPK">
-  <meta property="og:description" content="Press information and booking contact for Atlanta artist Deric.">
-  <meta property="og:image" content="/assets/hero/hero-poster.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="/assets/hero/hero-poster.jpg">
-  <link rel="stylesheet" href="/style.css?v=20261002-polish">
-  <link rel="stylesheet" href="/css/nav.css?v=20261002-polish">
-  <link rel="stylesheet" href="/css/pages.css?v=20261002-polish">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <style>
-    /* ── Highlight tags ── */
-    .highlight-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#161411">
+<title>Deric | Press</title>
+<meta name="description" content="Press photos, interviews, collaborations, coverage and media inquiries for Deric.">
+<link rel="canonical" href="https://dericmusic.com/press/">
+<meta property="og:title" content="Deric | Press">
+<meta property="og:site_name" content="Deric">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dericmusic.com/press/">
+<meta property="og:description" content="Press photos, interviews, collaborations, coverage and media inquiries for Deric.">
+<meta property="og:image" content="https://dericmusic.com/assets/artist/deric-plaza.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deric | Press">
+<meta name="twitter:description" content="Press photos, interviews, collaborations, coverage and media inquiries for Deric.">
+<meta name="twitter:image" content="https://dericmusic.com/assets/artist/deric-plaza.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/artist/deric-star-red.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" as="font" href="/assets/artist/anton.ttf" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/css/artist.css?v=1">
+<script src="/js/artist.js?v=1" defer></script>
 
-    .highlight-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.9rem;
-      font-size: 0.92rem;
-      color: rgba(245, 245, 245, 0.75);
-      line-height: 1.55;
-    }
-
-    .highlight-dot {
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: var(--accent);
-      flex-shrink: 0;
-      margin-top: 0.45rem;
-    }
-
-    .highlight-item a {
-      color: var(--text);
-      text-decoration: none;
-      border-bottom: 1px solid rgba(239, 51, 64, 0.4);
-    }
-
-    .highlight-item a:hover { border-color: var(--accent); }
-
-    /* ── Press photo request card ── */
-    .photo-request-card {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 2rem;
-      padding: 2rem 2.5rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      flex-wrap: wrap;
-    }
-
-    .photo-request-left {
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-    }
-
-    .photo-request-title {
-      font-size: 1rem;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-    }
-
-    .photo-request-sub {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
-
-    .btn-gold {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.6rem;
-      padding: 0.85rem 1.75rem;
-      background: var(--accent);
-      color: #0b0a0a;
-      border-radius: 999px;
-      text-decoration: none;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      transition: opacity 0.2s ease, transform 0.2s ease;
-      white-space: nowrap;
-    }
-
-    .btn-gold:hover {
-      opacity: 0.85;
-      transform: translateY(-1px);
-    }
-
-    /* ── Contact row ── */
-    .press-contact-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.5rem;
-    }
-
-    .press-contact-card {
-      padding: 1.75rem 2rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .press-contact-label {
-      font-size: 0.62rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      font-weight: 500;
-    }
-
-    .press-contact-value {
-      font-size: 0.95rem;
-      font-weight: 600;
-    }
-
-    .press-contact-value a {
-      color: var(--accent);
-      text-decoration: none;
-      border-bottom: 1px solid rgba(239, 51, 64, 0.3);
-      transition: border-color 0.2s ease;
-    }
-
-    .press-contact-value a:hover {
-      border-color: var(--accent);
-    }
-
-    /* ── Responsive ── */
-    @media (max-width: 768px) {
-      .press-contact-row {
-        grid-template-columns: 1fr;
-      }
-      .photo-request-card {
-        padding: 1.5rem;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .photo-request-card {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-    }
-  </style>    <link rel="canonical" href="https://dericmusic.com/press/">
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#0b0a0a">
 </head>
-<body>
-
-  <!-- Navigation -->
-  <nav class="site-nav solid" id="siteNav" aria-label="Site navigation">
-    <a href="/" class="nav-logo">Deric</a>
-    <div class="nav-links">
-      <a href="/music/">Music</a>
-      <a href="/videos/">Videos</a>
-      <a href="/about/">About</a>
-      <a href="/press/" aria-current="page">Press</a>
-      <a href="/contact/">Contact</a>
-        <a href="/merch/">Shop</a>
-    </div>
-    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-  <div class="nav-mobile" id="navMobile" aria-hidden="true">
-    <button class="nav-mobile-close" id="navMobileClose" aria-label="Close menu">✕</button>
-    <a href="/music/">Music</a>
-    <a href="/videos/">Videos</a>
-    <a href="/about/">About</a>
-    <a href="/press/" aria-current="page">Press</a>
-    <a href="/contact/">Contact</a>
-      <a href="/merch/">Shop</a>
-  </div>
-
-  <div class="page-wrap">
-
-    <!-- Page Hero -->
-    <header class="page-hero">
-      <div class="page-hero-inner">
-        <div class="page-kicker">Media Kit</div>
-        <h1 class="page-title">Press&nbsp;/&nbsp;EPK</h1>
-      </div>
-    </header>
-
-    <main class="page-main">
-
-<!-- ── Short Bio ── -->
-      <section class="p-section">
-        <div class="p-label">Short Bio</div>
-        <p class="p-body">
-          Deric (Drelyn Walker) is an Atlanta recording artist and songwriter working across R&amp;B and melodic rap.
-          His catalog includes the <em>Mood Swings &amp; Melodies</em> series and singles including
-          <em>Dank</em> and <em>Dog Sh*t</em>. His music has appeared on Spotify and Apple Music editorial playlists,
-          including Spotify's <em>Fresh Finds</em>.
-        </p>
-      </section>
-
-      <hr class="p-rule">
-
-      <section class="p-section" aria-label="Career statistics">
-        <div class="p-label">By the Numbers</div>
-        <div class="stats-row">
-          <div class="stat-item">
-            <div class="stat-value"><span class="stat-counter" data-target="20" data-suffix="M+" aria-hidden="true">20M+</span><span class="stat-sr-only">20M+</span></div>
-            <div class="stat-label">Total streams</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-value"><span class="stat-counter" data-target="200" data-suffix="+" aria-hidden="true">200+</span><span class="stat-sr-only">200+</span></div>
-            <div class="stat-label">Verified credits on Muso.ai</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-value"><span class="stat-counter" data-target="5" data-suffix="+" aria-hidden="true">5+</span><span class="stat-sr-only">5+</span></div>
-            <div class="stat-label">Years active</div>
-          </div>
-        </div>
-      </section>
-
-      <hr class="p-rule">
-
-      <!-- Selected releases -->
-      <section class="p-section">
-        <div class="p-label">Selected Releases</div>
-        <div class="highlight-list">
-          <div class="highlight-item">
-            <div class="highlight-dot"></div>
-            <a href="https://open.spotify.com/album/1iQduM0gfK4kNMISrSrwIR" target="_blank" rel="noopener noreferrer">Mood Swings &amp; Melodies III</a>
-          </div>
-          <div class="highlight-item">
-            <div class="highlight-dot"></div>
-            <a href="/dank/">Dank</a>
-          </div>
-          <div class="highlight-item">
-            <div class="highlight-dot"></div>
-            <a href="/dogshit/">Dog Sh*t</a>
-          </div>
-          <div class="highlight-item">
-            <div class="highlight-dot"></div>
-            <a href="/videos/">Watch videos</a>
-          </div>
-        </div>
-      </section>
-
-      <hr class="p-rule">
-
-      <!-- ── Press Photos ── -->
-      <section class="p-section">
-        <div class="p-label">Press Photos</div>
-        <div class="photo-request-card">
-          <div class="photo-request-left">
-            <div class="photo-request-title">High-Resolution Press Photos</div>
-            <div class="photo-request-sub">Contact us to request available press photos.</div>
-          </div>
-          <a class="btn-gold"
-             href="mailto:info@dericmusic.com?subject=Press%20Photo%20Request&body=Hi%20Deric%2C%0A%0AI%20would%20like%20to%20request%20high-resolution%20press%20photos%20for%20the%20following%20purpose%3A%0A%0A%5BPlease%20describe%20your%20publication%20or%20project%5D%0A%0AThank%20you.">
-            <i class="fas fa-images"></i> Request Photos
-          </a>
-        </div>
-      </section>
-
-      <hr class="p-rule">
-
-      <!-- ── Contact ── -->
-      <section class="p-section">
-        <div class="p-label">Press &amp; Booking</div>
-        <div class="press-contact-row">
-
-          <div class="press-contact-card">
-            <div class="press-contact-label">Press Inquiries</div>
-            <div class="press-contact-value">
-              <a href="mailto:info@dericmusic.com?subject=Press%20Inquiry">info@dericmusic.com</a>
-            </div>
-          </div>
-
-          <div class="press-contact-card">
-            <div class="press-contact-label">Booking &amp; Collaboration</div>
-            <div class="press-contact-value">
-              <a href="mailto:info@dericmusic.com?subject=Booking%20Inquiry">info@dericmusic.com</a>
-            </div>
-          </div>
-
-          <div class="press-contact-card">
-            <div class="press-contact-label">Management</div>
-            <div class="press-contact-value" style="color: var(--text-muted); font-weight: 400;">
-              Independent
-            </div>
-          </div>
-
-          <div class="press-contact-card">
-            <div class="press-contact-label">Based In</div>
-            <div class="press-contact-value" style="color: var(--text-muted); font-weight: 400;">
-              Atlanta, GA
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-    </main>
-  </div>
-
-  <!-- Footer -->
-  <footer class="page-footer">
-    <div class="page-footer-inner">
-      <nav class="page-footer-nav" aria-label="Footer navigation">
-        <a href="/music/">Music</a>
-        <a href="/videos/">Videos</a>
-        <a href="/about/">About</a>
-        <a href="/press/">Press</a>
-        <a href="/contact/">Contact</a>
-        <a href="/merch/">Shop</a>
-        <a href="https://service.dericmusic.com" target="_blank" rel="noopener">Services</a>
-      </nav>
-      <div class="page-footer-right">
-        <div class="page-footer-social">
-          <a href="https://instagram.com/envyderic" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://tiktok.com/@envyderic" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-          <a href="https://youtube.com/@envyderic" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-          <a href="https://on.soundcloud.com/QkBEypZEjKWjtqOwt4" target="_blank" rel="noopener noreferrer" aria-label="SoundCloud"><i class="fab fa-soundcloud"></i></a>
-          <a href="https://discord.gg/EMBhkprCtp" target="_blank" rel="noopener noreferrer" aria-label="Discord"><i class="fab fa-discord"></i></a>
-        </div>
-        <div class="page-footer-copy">© 2026 Deric. All rights reserved.</div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="/js/nav.js?v=20261002-polish"></script>
-  <script src="/js/stat-counters.js?v=20261002-polish"></script>
+<body data-view="press">
+<header>
+<a href="/" class="mark" aria-label="Deric homepage"><svg viewBox="0 0 100 78" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2 65L13 63 37 15 25 17C18 19 20 29 11 28 0 26 10 12 35 9 65 3 97 8 90 38 84 61 63 70 34 70L0 72ZM55 13L30 64C63 64 68 41 72 30 75 16 67 12 55 13"/><path d="M84 46q0 13 14 14-13 2-19 16 1-13-13-13 12-3 18-17" stroke="var(--cut)" stroke-width="2"/></svg></a><button id="menuOpen" aria-label="Open menu" aria-controls="menu" aria-haspopup="dialog"><i></i><i></i></button></header>
+<main>
+<section id="press" class="page">
+<h1>Press</h1>
+<div class="pressFeature">
+<a href="https://soundcloud.com/pnbrock/timin"><img loading="lazy" src="/assets/artist/timin.jpg" alt="SoundCloud Daze"></a>
+<div><small>SoundCloud Daze &nbsp; / &nbsp; 2022</small><h2>Timin’</h2><p>PnB Rock feat. Envy Deric</p><a class="link" href="https://soundcloud.com/pnbrock/timin">Listen on SoundCloud</a>
+<a class="coverage" href="https://www.hotnewhiphop.com/371599-pnb-rock-celebrates-soundcloud-daze-on-new-mixtape-new-mixtape">Read the HotNewHipHop coverage</a></div></div>
+<h2>Photos</h2>
+<div class="pressphotos">
+<button type="button" data-photo="/assets/artist/deric-plaza.jpg" aria-label="Enlarge Deric in a brown jacket"><img loading="lazy" src="/assets/artist/deric-plaza.jpg" alt="Deric in a brown jacket"></button>
+<button type="button" data-photo="/assets/artist/deric-onstage.jpg" aria-label="Enlarge Deric on stage"><img loading="lazy" src="/assets/artist/deric-onstage.jpg" alt="Deric on stage"></button>
+<button type="button" data-photo="/assets/artist/deric-nike.jpg" aria-label="Enlarge Deric in a black Nike beanie"><img loading="lazy" src="/assets/artist/deric-nike.jpg" alt="Deric in a black Nike beanie"></button>
+<button type="button" data-photo="/assets/artist/deric-jersey.jpg" aria-label="Enlarge Deric in a red jersey"><img loading="lazy" src="/assets/artist/deric-jersey.jpg" alt="Deric in a red jersey"></button>
+<button type="button" data-photo="/assets/artist/deric-crowd.jpg" aria-label="Enlarge Deric with the crowd"><img loading="lazy" src="/assets/artist/deric-crowd.jpg" alt="Deric with the crowd"></button></div>
+<a class="link" href="mailto:info@dericmusic.com?subject=Press%20photos">Request press photos</a>
+<div class="interview profile">
+<a href="https://atiba467.substack.com/p/my-a-and-r-list-012-deric"><img src="/assets/artist/deric-halo.jpg" loading="lazy" alt="Deric in a varsity jacket"><div><small>Atiba G &nbsp; / &nbsp; February 2026</small><h2>My A&amp;R List 012: Deric</h2><p>Atiba G on the <em>Mood Swings &amp; Melodies</em> series.</p><span class="link">Read profile</span></div></a></div>
+<div class="interview">
+<a href="https://www.youtube.com/watch?v=aiT0EFbi1tQ"><img loading="lazy" src="/assets/artist/soul-serum.jpg" alt="Deric on Soul Serum"><div><small>Interview &nbsp; / &nbsp; Soul Serum</small><h2>Deric on meeting PnB Rock and finding his sound</h2><span class="link">Watch interview</span></div></a></div>
+<div class="stats" aria-label="By the numbers"><span><b>20M+</b>Streams</span><span><b>200+</b>Muso.ai credits</span><span><b>5+</b>Years active</span></div>
+<a class="link" href="mailto:info@dericmusic.com?subject=Press%20inquiry">Press inquiries</a>
+</section>
+</main>
+<footer><nav class="socials" aria-label="Social profiles">
+<a href="https://instagram.com/envyderic" aria-label="Instagram"><img src="/assets/artist/instagram.svg" alt=""></a>
+<a href="https://www.tiktok.com/@envyderic" aria-label="TikTok"><img src="/assets/artist/tiktok.svg" alt=""></a>
+<a href="https://youtube.com/@envyderic" aria-label="YouTube"><img src="/assets/artist/youtube.svg" alt=""></a>
+<a href="https://open.spotify.com/artist/08nIFJLOyYWc5eWJCa4S8X" aria-label="Spotify"><img src="/assets/artist/spotify.svg" alt=""></a>
+<a href="https://soundcloud.com/deric-music-920338099" aria-label="SoundCloud"><img src="/assets/artist/soundcloud.svg" alt=""></a>
+<a href="https://discord.gg/EMBhkprCtp" aria-label="Discord"><img src="/assets/artist/discord.svg" alt=""></a></nav><small>© 2026 Deric</small></footer>
+<dialog id="menu" aria-label="Site menu"><div class="panel">
+<a href="/" class="mark" aria-label="Deric homepage"><svg viewBox="0 0 100 78" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2 65L13 63 37 15 25 17C18 19 20 29 11 28 0 26 10 12 35 9 65 3 97 8 90 38 84 61 63 70 34 70L0 72ZM55 13L30 64C63 64 68 41 72 30 75 16 67 12 55 13"/><path d="M84 46q0 13 14 14-13 2-19 16 1-13-13-13 12-3 18-17" stroke="var(--cut)" stroke-width="2"/></svg></a><button class="close" data-close aria-label="Close menu" autofocus></button>
+<nav class="links">
+<a href="/music/">music</a>
+<a href="/videos/">videos</a>
+<a href="/about/">about</a>
+<a href="/press/">press</a>
+<a href="/contact/">contact</a>
+<a href="/merch/">shop</a>
+<a href="/join/">Stay tapped in</a></nav>
+<nav class="socials" aria-label="Social profiles">
+<a href="https://instagram.com/envyderic" aria-label="Instagram"><img src="/assets/artist/instagram.svg" alt=""></a>
+<a href="https://www.tiktok.com/@envyderic" aria-label="TikTok"><img src="/assets/artist/tiktok.svg" alt=""></a>
+<a href="https://youtube.com/@envyderic" aria-label="YouTube"><img src="/assets/artist/youtube.svg" alt=""></a>
+<a href="https://open.spotify.com/artist/08nIFJLOyYWc5eWJCa4S8X" aria-label="Spotify"><img src="/assets/artist/spotify.svg" alt=""></a>
+<a href="https://soundcloud.com/deric-music-920338099" aria-label="SoundCloud"><img src="/assets/artist/soundcloud.svg" alt=""></a>
+<a href="https://discord.gg/EMBhkprCtp" aria-label="Discord"><img src="/assets/artist/discord.svg" alt=""></a></nav></div></dialog>
+<dialog id="viewer" aria-label="Photo viewer"><button class="close" data-close aria-label="Close photo" autofocus></button><img alt=""><div><span></span><a download>Download</a></div></dialog>
+<noscript><nav class="links" aria-label="Pages">
+<a href="/music/">music</a>
+<a href="/videos/">videos</a>
+<a href="/about/">about</a>
+<a href="/press/">press</a>
+<a href="/contact/">contact</a>
+<a href="/merch/">shop</a>
+<a href="/join/">Stay tapped in</a></nav></noscript>
 </body>
 </html>

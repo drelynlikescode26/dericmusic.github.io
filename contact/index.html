@@ -1,324 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Deric | Contact</title>
-  <meta name="description" content="Contact Deric for bookings, press, or fan inquiries. Reach out at info@dericmusic.com">
-  <meta property="og:title" content="Deric | Contact">
-  <meta property="og:description" content="Contact Deric for bookings, press, or fan inquiries.">
-  <meta property="og:image" content="/assets/hero/hero-poster.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="/assets/hero/hero-poster.jpg">
-  <link rel="stylesheet" href="/style.css?v=20261002-polish">
-  <link rel="stylesheet" href="/css/nav.css?v=20261002-polish">
-  <link rel="stylesheet" href="/css/pages.css?v=20261002-polish">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">    <link rel="canonical" href="https://dericmusic.com/contact/">
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#0b0a0a">
-    <link rel="stylesheet" href="/css/newsletter.css?v=20261002-polish">
-    <script src="/js/newsletter.js?v=20261002-polish" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#161411">
+<title>Deric | Contact</title>
+<meta name="description" content="Contact Deric for bookings, features, press, fan messages and professional music services.">
+<link rel="canonical" href="https://dericmusic.com/contact/">
+<meta property="og:title" content="Deric | Contact">
+<meta property="og:site_name" content="Deric">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dericmusic.com/contact/">
+<meta property="og:description" content="Contact Deric for bookings, features, press, fan messages and professional music services.">
+<meta property="og:image" content="https://dericmusic.com/assets/artist/deric-nike.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deric | Contact">
+<meta name="twitter:description" content="Contact Deric for bookings, features, press, fan messages and professional music services.">
+<meta name="twitter:image" content="https://dericmusic.com/assets/artist/deric-nike.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/artist/deric-star-red.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" as="font" href="/assets/artist/anton.ttf" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/css/artist.css?v=1">
+<script src="/js/artist.js?v=1" defer></script>
+
 </head>
-<body>
+<body data-view="contact">
+<header>
+<a href="/" class="mark" aria-label="Deric homepage"><svg viewBox="0 0 100 78" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2 65L13 63 37 15 25 17C18 19 20 29 11 28 0 26 10 12 35 9 65 3 97 8 90 38 84 61 63 70 34 70L0 72ZM55 13L30 64C63 64 68 41 72 30 75 16 67 12 55 13"/><path d="M84 46q0 13 14 14-13 2-19 16 1-13-13-13 12-3 18-17" stroke="var(--cut)" stroke-width="2"/></svg></a><button id="menuOpen" aria-label="Open menu" aria-controls="menu" aria-haspopup="dialog"><i></i><i></i></button></header>
+<main>
+<section id="contact" class="page">
+<h1>Contact</h1>
+<div class="contact-grid"><div>
+<h2>Business &amp; booking</h2>
+<a href="mailto:info@dericmusic.com">info@dericmusic.com</a>
+<h2>Professional services</h2>
+<a href="https://service.dericmusic.com">Songwriting, vocals &amp; engineering</a>
+<h2>FAQ</h2>
+<details><summary>Booking a show?</summary><p>Include the date, venue, city, set length and budget.</p></details>
+<details><summary>Looking for a feature?</summary><p>Send a private link to the song, your timeline and the part you have in mind.</p></details>
+</div>
+<form id="inquiry" action="https://formspree.io/f/xjgpwpyv" method="post">
+<input name="_gotcha" hidden tabindex="-1" autocomplete="off"><input type="hidden" name="_subject" value="Deric Music inquiry">
+<label>Inquiry<select name="inquiry_type"><option>Booking</option><option>Feature or collaboration</option><option>Sync licensing</option><option>Press</option><option>Fan message</option><option>Other</option></select></label>
+<label>Name<input required name="name" autocomplete="name" pattern=".*\S.*" maxlength="100"></label>
+<label>Email<input required name="email" type="email" autocomplete="email"></label>
+<label>Message<textarea name="message" required rows="4" maxlength="4000"></textarea></label>
+<button type="submit">Send message</button><p role="status"></p>
+</form></div>
+</section>
+</main>
+<footer><nav class="socials" aria-label="Social profiles">
+<a href="https://instagram.com/envyderic" aria-label="Instagram"><img src="/assets/artist/instagram.svg" alt=""></a>
+<a href="https://www.tiktok.com/@envyderic" aria-label="TikTok"><img src="/assets/artist/tiktok.svg" alt=""></a>
+<a href="https://youtube.com/@envyderic" aria-label="YouTube"><img src="/assets/artist/youtube.svg" alt=""></a>
+<a href="https://open.spotify.com/artist/08nIFJLOyYWc5eWJCa4S8X" aria-label="Spotify"><img src="/assets/artist/spotify.svg" alt=""></a>
+<a href="https://soundcloud.com/deric-music-920338099" aria-label="SoundCloud"><img src="/assets/artist/soundcloud.svg" alt=""></a>
+<a href="https://discord.gg/EMBhkprCtp" aria-label="Discord"><img src="/assets/artist/discord.svg" alt=""></a></nav><small>© 2026 Deric</small></footer>
+<dialog id="menu" aria-label="Site menu"><div class="panel">
+<a href="/" class="mark" aria-label="Deric homepage"><svg viewBox="0 0 100 78" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2 65L13 63 37 15 25 17C18 19 20 29 11 28 0 26 10 12 35 9 65 3 97 8 90 38 84 61 63 70 34 70L0 72ZM55 13L30 64C63 64 68 41 72 30 75 16 67 12 55 13"/><path d="M84 46q0 13 14 14-13 2-19 16 1-13-13-13 12-3 18-17" stroke="var(--cut)" stroke-width="2"/></svg></a><button class="close" data-close aria-label="Close menu" autofocus></button>
+<nav class="links">
+<a href="/music/">music</a>
+<a href="/videos/">videos</a>
+<a href="/about/">about</a>
+<a href="/press/">press</a>
+<a href="/contact/">contact</a>
+<a href="/merch/">shop</a>
+<a href="/join/">Stay tapped in</a></nav>
+<nav class="socials" aria-label="Social profiles">
+<a href="https://instagram.com/envyderic" aria-label="Instagram"><img src="/assets/artist/instagram.svg" alt=""></a>
+<a href="https://www.tiktok.com/@envyderic" aria-label="TikTok"><img src="/assets/artist/tiktok.svg" alt=""></a>
+<a href="https://youtube.com/@envyderic" aria-label="YouTube"><img src="/assets/artist/youtube.svg" alt=""></a>
+<a href="https://open.spotify.com/artist/08nIFJLOyYWc5eWJCa4S8X" aria-label="Spotify"><img src="/assets/artist/spotify.svg" alt=""></a>
+<a href="https://soundcloud.com/deric-music-920338099" aria-label="SoundCloud"><img src="/assets/artist/soundcloud.svg" alt=""></a>
+<a href="https://discord.gg/EMBhkprCtp" aria-label="Discord"><img src="/assets/artist/discord.svg" alt=""></a></nav></div></dialog>
 
-  <!-- Navigation -->
-  <nav class="site-nav solid" id="siteNav" aria-label="Site navigation">
-    <a href="/" class="nav-logo">Deric</a>
-    <div class="nav-links">
-      <a href="/music/">Music</a>
-      <a href="/videos/">Videos</a>
-      <a href="/about/">About</a>
-      <a href="/press/">Press</a>
-      <a href="/contact/" aria-current="page">Contact</a>
-        <a href="/merch/">Shop</a>
-    </div>
-    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-  <div class="nav-mobile" id="navMobile" aria-hidden="true">
-    <button class="nav-mobile-close" id="navMobileClose" aria-label="Close menu">✕</button>
-    <a href="/music/">Music</a>
-    <a href="/videos/">Videos</a>
-    <a href="/about/">About</a>
-    <a href="/press/">Press</a>
-    <a href="/contact/" aria-current="page">Contact</a>
-      <a href="/merch/">Shop</a>
-  </div>
-
-  <div class="page-wrap">
-
-    <!-- Page Hero -->
-    <header class="page-hero">
-      <div class="page-hero-inner">
-        <div class="page-kicker">Deric</div>
-        <h1 class="page-title">Contact</h1>
-      </div>
-    </header>
-
-    <main class="page-main">
-
-      <!-- ── Newsletter Signup ── -->
-      <section class="p-section" id="newsletter" style="padding-bottom:0">
-        <div style="background:rgba(239, 51, 64,0.06);border:1px solid rgba(239, 51, 64,0.18);border-radius:20px;padding:2.5rem 2rem;max-width:540px;margin:0 auto;text-align:center;">
-          <div style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin-bottom:0.6rem;">Stay Tapped In</div>
-          <h2 style="font-size:1.4rem;font-weight:700;letter-spacing:-0.02em;margin-bottom:0.5rem;">Get updates by email</h2>
-          <p style="font-size:0.85rem;color:var(--muted);margin-bottom:1.5rem;">Hear about new music and shows when there is news to share.</p>
-          <div data-newsletter>
-              <div class="ml-embedded" data-form="ZEx5pV"></div>
-              <p data-newsletter-status role="status" aria-live="polite"></p>
-              <details data-newsletter-fallback open>
-                <summary>Use the email request form instead</summary>
-                <p>This sends your address to Deric. It does not automatically subscribe you to the mailing list.</p>
-                <form id="newsletterForm" action="https://formspree.io/f/xjgpwpyv" method="POST" style="display:flex;gap:0.6rem;flex-wrap:wrap;justify-content:center;">
-            <input type="hidden" name="_subject" value="Website signup: dericmusic.com">
-            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-            <label for="nlEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;">Email address</label>
-            <input type="email" name="email" id="nlEmail" required placeholder="Email address" autocomplete="email"
-              style="flex:1;min-width:200px;padding:0.85rem 1.1rem;border-radius:12px;border:1px solid var(--border);background:rgba(255,255,255,0.05);color:var(--text);font-family:inherit;font-size:0.88rem;outline:none;">
-            <button type="submit" id="nlBtn"
-              style="padding:0.85rem 1.6rem;border-radius:12px;border:none;background:var(--accent);color:#0b0a0a;font-family:inherit;font-size:0.82rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;white-space:nowrap;transition:opacity 0.2s;">
-              Send request
-            </button>
-          </form>
-          <div id="nlStatus" role="status" aria-live="polite" style="margin-top:0.85rem;font-size:0.82rem;display:none;"></div>
-              </details>
-            </div>
-        </div>
-      </section>
-
-      <script>
-      (function () {
-        var form = document.getElementById('newsletterForm');
-        var btn  = document.getElementById('nlBtn');
-        var status = document.getElementById('nlStatus');
-        if (!form) return;
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();
-          if (!form.reportValidity()) return;
-          btn.disabled = true;
-          btn.textContent = 'Sending…';
-          fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
-            .then(function (r) {
-              if (r.ok) {
-                status.style.display = 'block';
-                status.style.color = '#1db954';
-                status.textContent = 'Thanks. We received your email.';
-                form.reset();
-                btn.textContent = 'Request received ✓';
-              } else { throw new Error(); }
-            })
-            .catch(function () {
-              status.style.display = 'block';
-              status.style.color = '#ff6b6b';
-              status.textContent = 'Could not send your email. Please try again.';
-              btn.disabled = false;
-              btn.textContent = 'Send request';
-            });
-        });
-      })();
-      </script>
-
-      <!-- Services Callout -->
-      <section class="services-callout">
-        <div class="services-callout-inner">
-          <div class="services-callout-text">
-            <div class="services-callout-label">Professional Services</div>
-            <h2 class="services-callout-title">Need something built?</h2>
-            <p class="services-callout-desc">Beats, production, features, and mixing. Visit the services site to see what is available.</p>
-          </div>
-          <a href="https://service.dericmusic.com" class="services-callout-btn" target="_blank" rel="noopener">
-            View Services &rarr;
-          </a>
-        </div>
-      </section>
-
-      <style>
-        .form-status {
-          display: none;
-          padding: 1rem 1.25rem;
-          border-radius: 12px;
-          font-size: 0.85rem;
-          font-weight: 500;
-          margin-top: 0.5rem;
-        }
-        .form-status.success {
-          display: block;
-          background: rgba(29, 185, 84, 0.1);
-          border: 1px solid rgba(29, 185, 84, 0.25);
-          color: #1db954;
-        }
-        .form-status.error {
-          display: block;
-          background: rgba(255, 80, 80, 0.1);
-          border: 1px solid rgba(255, 80, 80, 0.25);
-          color: #ff6b6b;
-        }
-        .form-submit:disabled {
-          opacity: 0.55;
-          cursor: not-allowed;
-          transform: none !important;
-        }
-      </style>
-
-      <section class="p-section">
-        <div class="contact-cols">
-
-          <!-- Fan Message -->
-          <div>
-            <span class="contact-col-label">Fan Message</span>
-            <form class="form" id="fanForm" action="https://formspree.io/f/xjgpwpyv" method="POST">
-              <input type="hidden" name="_subject" value="Fan message: dericmusic.com">
-              <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-
-              <div class="form-row">
-                <div class="form-field">
-                  <label for="fan-name">Name</label>
-                  <input type="text" id="fan-name" name="name" placeholder="Your name" autocomplete="name" required>
-                </div>
-                <div class="form-field">
-                  <label for="fan-email">Email</label>
-                  <input type="email" id="fan-email" name="email" placeholder="your@email.com" autocomplete="email" required>
-                </div>
-              </div>
-              <div class="form-field">
-                <label for="fan-message">Message</label>
-                <textarea id="fan-message" name="message" rows="5" placeholder="Say something..." required></textarea>
-              </div>
-              <button type="submit" class="form-submit" id="fanSubmit">Send Message</button>
-              <div class="form-status" id="fanStatus" role="status" aria-live="polite"></div>
-            </form>
-          </div>
-
-          <!-- Business / Booking -->
-          <div>
-            <span class="contact-col-label">Business &amp; Booking</span>
-            <form class="form" id="bizForm" action="https://formspree.io/f/xjgpwpyv" method="POST">
-              <input type="hidden" name="_subject" value="Business inquiry: dericmusic.com">
-              <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-
-              <div class="form-row">
-                <div class="form-field">
-                  <label for="biz-name">Name</label>
-                  <input type="text" id="biz-name" name="name" placeholder="Your name" autocomplete="name" required>
-                </div>
-                <div class="form-field">
-                  <label for="biz-email">Email</label>
-                  <input type="email" id="biz-email" name="email" placeholder="your@email.com" autocomplete="email" required>
-                </div>
-              </div>
-              <div class="form-field">
-                <label for="biz-type">Inquiry Type</label>
-                <select id="biz-type" name="inquiry_type" required>
-                  <option value="" disabled selected>Select inquiry type</option>
-                  <option value="booking">Booking / Performance</option>
-                  <option value="sync">Sync Licensing</option>
-                  <option value="feature">Feature / Collaboration</option>
-                  <option value="press">Press / Media</option>
-                  <option value="other">Other</option>
-                </select>
-              </div>
-              <div class="form-field">
-                <label for="biz-message">Details</label>
-                <textarea id="biz-message" name="message" rows="5" placeholder="Tell me about the project or opportunity..." required></textarea>
-              </div>
-              <button type="submit" class="form-submit" id="bizSubmit">Send Inquiry</button>
-              <div class="form-status" id="bizStatus" role="status" aria-live="polite"></div>
-            </form>
-
-            <div class="contact-info" style="margin-top: 2.5rem;">
-              <div class="contact-info-item">
-                <div class="contact-info-label">Direct Email</div>
-                <div class="contact-info-value">
-                  <a href="mailto:info@dericmusic.com">info@dericmusic.com</a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-    </main>
-  </div>
-
-  <!-- Footer -->
-  <footer class="page-footer">
-    <div class="page-footer-inner">
-      <nav class="page-footer-nav" aria-label="Footer navigation">
-        <a href="/music/">Music</a>
-        <a href="/videos/">Videos</a>
-        <a href="/about/">About</a>
-        <a href="/press/">Press</a>
-        <a href="/contact/">Contact</a>
-        <a href="/merch/">Shop</a>
-        <a href="https://service.dericmusic.com" target="_blank" rel="noopener">Services</a>
-      </nav>
-      <div class="page-footer-right">
-        <div class="page-footer-social">
-          <a href="https://instagram.com/envyderic" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://tiktok.com/@envyderic" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-          <a href="https://youtube.com/@envyderic" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-          <a href="https://on.soundcloud.com/QkBEypZEjKWjtqOwt4" target="_blank" rel="noopener noreferrer" aria-label="SoundCloud"><i class="fab fa-soundcloud"></i></a>
-          <a href="https://discord.gg/EMBhkprCtp" target="_blank" rel="noopener noreferrer" aria-label="Discord"><i class="fab fa-discord"></i></a>
-        </div>
-        <div class="page-footer-copy">© 2026 Deric. All rights reserved.</div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="/js/nav.js?v=20261002-polish"></script>
-  <script>
-    function setupForm(formId, btnId, statusId, btnLabel) {
-      var form   = document.getElementById(formId);
-      var btn    = document.getElementById(btnId);
-      var status = document.getElementById(statusId);
-
-      if (!form) return;
-
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        btn.disabled = true;
-        btn.textContent = 'Sending…';
-        status.className = 'form-status';
-        status.textContent = '';
-
-        fetch(form.action, {
-          method: 'POST',
-          body: new FormData(form),
-          headers: { 'Accept': 'application/json' }
-        })
-        .then(function (res) {
-          if (res.ok) {
-            status.className = 'form-status success';
-            status.textContent = 'Message sent. Thanks for reaching out.';
-            form.reset();
-          } else {
-            throw new Error();
-          }
-        })
-        .catch(function () {
-          status.className = 'form-status error';
-          status.textContent = 'Something went wrong. Email info@dericmusic.com directly.';
-        })
-        .finally(function () {
-          btn.disabled = false;
-          btn.textContent = btnLabel;
-        });
-      });
-    }
-
-    setupForm('fanForm', 'fanSubmit', 'fanStatus', 'Send Message');
-    setupForm('bizForm', 'bizSubmit', 'bizStatus', 'Send Inquiry');
-  </script>
-
+<noscript><nav class="links" aria-label="Pages">
+<a href="/music/">music</a>
+<a href="/videos/">videos</a>
+<a href="/about/">about</a>
+<a href="/press/">press</a>
+<a href="/contact/">contact</a>
+<a href="/merch/">shop</a>
+<a href="/join/">Stay tapped in</a></nav></noscript>
 </body>
 </html>
